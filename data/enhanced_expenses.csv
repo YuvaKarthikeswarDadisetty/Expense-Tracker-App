@@ -1,0 +1,501 @@
+Date,Category,Amount,Payment_Method,Month,Day,Year,Month_Name,Day_of_Week,Is_Weekend,Expense_Level,Cumulative_Spend,Daily_Total
+2024-01-01,Healthcare,4133,Cash,1,1,2024,January,Monday,False,High,4133,25717
+2024-01-01,Travel,2767,Net Banking,1,1,2024,January,Monday,False,Medium,6900,25717
+2024-01-01,Rent,18817,Card,1,1,2024,January,Monday,False,High,25717,25717
+2024-01-02,Rent,8899,Cash,1,2,2024,January,Tuesday,False,High,34616,23725
+2024-01-02,Healthcare,3517,Card,1,2,2024,January,Tuesday,False,High,38133,23725
+2024-01-02,Entertainment,8330,UPI,1,2,2024,January,Tuesday,False,High,46463,23725
+2024-01-02,Shopping,2582,Net Banking,1,2,2024,January,Tuesday,False,Medium,49045,23725
+2024-01-02,Food,397,Cash,1,2,2024,January,Tuesday,False,Low,49442,23725
+2024-01-03,Travel,8709,UPI,1,3,2024,January,Wednesday,False,High,58151,21489
+2024-01-03,Rent,12780,Card,1,3,2024,January,Wednesday,False,High,70931,21489
+2024-01-04,Bills,1509,Card,1,4,2024,January,Thursday,False,Medium,72440,4058
+2024-01-04,Shopping,230,Net Banking,1,4,2024,January,Thursday,False,Low,72670,4058
+2024-01-04,Travel,2319,UPI,1,4,2024,January,Thursday,False,Medium,74989,4058
+2024-01-05,Entertainment,2097,Cash,1,5,2024,January,Friday,False,Medium,77086,15603
+2024-01-05,Shopping,5860,Card,1,5,2024,January,Friday,False,High,82946,15603
+2024-01-05,Entertainment,7646,Net Banking,1,5,2024,January,Friday,False,High,90592,15603
+2024-01-06,Healthcare,5719,Cash,1,6,2024,January,Saturday,True,High,96311,6331
+2024-01-06,Food,612,Net Banking,1,6,2024,January,Saturday,True,Medium,96923,6331
+2024-01-07,Food,165,Card,1,7,2024,January,Sunday,True,Low,97088,165
+2024-01-08,Rent,10920,UPI,1,8,2024,January,Monday,False,High,108008,21183
+2024-01-08,Food,199,Card,1,8,2024,January,Monday,False,Low,108207,21183
+2024-01-08,Healthcare,1624,Card,1,8,2024,January,Monday,False,Medium,109831,21183
+2024-01-08,Travel,8440,Net Banking,1,8,2024,January,Monday,False,High,118271,21183
+2024-01-09,Healthcare,6569,UPI,1,9,2024,January,Tuesday,False,High,124840,16708
+2024-01-09,Entertainment,4624,Net Banking,1,9,2024,January,Tuesday,False,High,129464,16708
+2024-01-09,Travel,5515,Card,1,9,2024,January,Tuesday,False,High,134979,16708
+2024-01-10,Entertainment,1566,Card,1,10,2024,January,Wednesday,False,Medium,136545,1566
+2024-01-11,Bills,1066,UPI,1,11,2024,January,Thursday,False,Medium,137611,1066
+2024-01-12,Food,229,Cash,1,12,2024,January,Friday,False,Low,137840,13108
+2024-01-12,Rent,11714,Net Banking,1,12,2024,January,Friday,False,High,149554,13108
+2024-01-12,Healthcare,1165,Cash,1,12,2024,January,Friday,False,Medium,150719,13108
+2024-01-13,Food,460,UPI,1,13,2024,January,Saturday,True,Low,151179,5237
+2024-01-13,Food,480,Cash,1,13,2024,January,Saturday,True,Low,151659,5237
+2024-01-13,Bills,4297,Card,1,13,2024,January,Saturday,True,High,155956,5237
+2024-01-14,Food,433,Card,1,14,2024,January,Sunday,True,Low,156389,6849
+2024-01-14,Healthcare,6416,Card,1,14,2024,January,Sunday,True,High,162805,6849
+2024-01-15,Bills,9895,Net Banking,1,15,2024,January,Monday,False,High,172700,24488
+2024-01-15,Food,101,Cash,1,15,2024,January,Monday,False,Low,172801,24488
+2024-01-15,Healthcare,581,Cash,1,15,2024,January,Monday,False,Medium,173382,24488
+2024-01-15,Travel,5865,Card,1,15,2024,January,Monday,False,High,179247,24488
+2024-01-15,Bills,2690,Card,1,15,2024,January,Monday,False,Medium,181937,24488
+2024-01-15,Bills,5356,UPI,1,15,2024,January,Monday,False,High,187293,24488
+2024-01-16,Bills,3083,UPI,1,16,2024,January,Tuesday,False,High,190376,7989
+2024-01-16,Bills,4906,Card,1,16,2024,January,Tuesday,False,High,195282,7989
+2024-01-17,Shopping,441,Card,1,17,2024,January,Wednesday,False,Low,195723,1132
+2024-01-17,Food,691,Net Banking,1,17,2024,January,Wednesday,False,Medium,196414,1132
+2024-01-18,Travel,2651,Cash,1,18,2024,January,Thursday,False,Medium,199065,8628
+2024-01-18,Entertainment,5977,Cash,1,18,2024,January,Thursday,False,High,205042,8628
+2024-01-19,Food,412,Cash,1,19,2024,January,Friday,False,Low,205454,412
+2024-01-20,Healthcare,5590,UPI,1,20,2024,January,Saturday,True,High,211044,5590
+2024-01-21,Food,836,UPI,1,21,2024,January,Sunday,True,Medium,211880,6378
+2024-01-21,Healthcare,332,Cash,1,21,2024,January,Sunday,True,Low,212212,6378
+2024-01-21,Food,806,UPI,1,21,2024,January,Sunday,True,Medium,213018,6378
+2024-01-21,Food,629,Net Banking,1,21,2024,January,Sunday,True,Medium,213647,6378
+2024-01-21,Travel,3775,Cash,1,21,2024,January,Sunday,True,High,217422,6378
+2024-01-22,Rent,18574,Net Banking,1,22,2024,January,Monday,False,High,235996,27517
+2024-01-22,Rent,8021,Cash,1,22,2024,January,Monday,False,High,244017,27517
+2024-01-22,Travel,922,Card,1,22,2024,January,Monday,False,Medium,244939,27517
+2024-01-23,Rent,17989,UPI,1,23,2024,January,Tuesday,False,High,262928,35454
+2024-01-23,Rent,17465,Card,1,23,2024,January,Tuesday,False,High,280393,35454
+2024-01-24,Entertainment,6556,Card,1,24,2024,January,Wednesday,False,High,286949,26101
+2024-01-24,Entertainment,8273,Net Banking,1,24,2024,January,Wednesday,False,High,295222,26101
+2024-01-24,Healthcare,174,UPI,1,24,2024,January,Wednesday,False,Low,295396,26101
+2024-01-24,Shopping,1704,Card,1,24,2024,January,Wednesday,False,Medium,297100,26101
+2024-01-24,Rent,9394,Cash,1,24,2024,January,Wednesday,False,High,306494,26101
+2024-01-25,Travel,1401,UPI,1,25,2024,January,Thursday,False,Medium,307895,1401
+2024-01-26,Travel,3069,Cash,1,26,2024,January,Friday,False,High,310964,3069
+2024-01-27,Rent,11427,UPI,1,27,2024,January,Saturday,True,High,322391,32670
+2024-01-27,Rent,17274,Cash,1,27,2024,January,Saturday,True,High,339665,32670
+2024-01-27,Travel,3552,Cash,1,27,2024,January,Saturday,True,High,343217,32670
+2024-01-27,Food,417,Card,1,27,2024,January,Saturday,True,Low,343634,32670
+2024-01-28,Food,729,Cash,1,28,2024,January,Sunday,True,Medium,344363,28841
+2024-01-28,Rent,12109,Card,1,28,2024,January,Sunday,True,High,356472,28841
+2024-01-28,Entertainment,4712,Card,1,28,2024,January,Sunday,True,High,361184,28841
+2024-01-28,Entertainment,7963,Cash,1,28,2024,January,Sunday,True,High,369147,28841
+2024-01-28,Healthcare,3328,Cash,1,28,2024,January,Sunday,True,High,372475,28841
+2024-01-29,Healthcare,1220,Net Banking,1,29,2024,January,Monday,False,Medium,373695,5552
+2024-01-29,Healthcare,4332,Cash,1,29,2024,January,Monday,False,High,378027,5552
+2024-01-30,Bills,1408,UPI,1,30,2024,January,Tuesday,False,Medium,379435,5264
+2024-01-30,Travel,3856,Cash,1,30,2024,January,Tuesday,False,High,383291,5264
+2024-02-01,Bills,5575,Cash,2,1,2024,February,Thursday,False,High,388866,6450
+2024-02-01,Food,875,Card,2,1,2024,February,Thursday,False,Medium,389741,6450
+2024-02-02,Travel,9610,Cash,2,2,2024,February,Friday,False,High,399351,75900
+2024-02-02,Bills,5719,UPI,2,2,2024,February,Friday,False,High,405070,75900
+2024-02-02,Rent,16503,Net Banking,2,2,2024,February,Friday,False,High,421573,75900
+2024-02-02,Healthcare,9030,Card,2,2,2024,February,Friday,False,High,430603,75900
+2024-02-02,Rent,15867,Net Banking,2,2,2024,February,Friday,False,High,446470,75900
+2024-02-02,Rent,19171,Card,2,2,2024,February,Friday,False,High,465641,75900
+2024-02-03,Food,220,Net Banking,2,3,2024,February,Saturday,True,Low,465861,5712
+2024-02-03,Healthcare,5492,Card,2,3,2024,February,Saturday,True,High,471353,5712
+2024-02-04,Shopping,4666,UPI,2,4,2024,February,Sunday,True,High,476019,14801
+2024-02-04,Food,851,UPI,2,4,2024,February,Sunday,True,Medium,476870,14801
+2024-02-04,Shopping,9284,Net Banking,2,4,2024,February,Sunday,True,High,486154,14801
+2024-02-05,Healthcare,1050,UPI,2,5,2024,February,Monday,False,Medium,487204,4016
+2024-02-05,Shopping,2966,Net Banking,2,5,2024,February,Monday,False,Medium,490170,4016
+2024-02-06,Shopping,6084,Cash,2,6,2024,February,Tuesday,False,High,496254,22341
+2024-02-06,Travel,2179,Cash,2,6,2024,February,Tuesday,False,Medium,498433,22341
+2024-02-06,Rent,14078,Net Banking,2,6,2024,February,Tuesday,False,High,512511,22341
+2024-02-07,Food,244,Cash,2,7,2024,February,Wednesday,False,Low,512755,26071
+2024-02-07,Healthcare,6250,Card,2,7,2024,February,Wednesday,False,High,519005,26071
+2024-02-07,Rent,19577,Card,2,7,2024,February,Wednesday,False,High,538582,26071
+2024-02-08,Entertainment,6236,Net Banking,2,8,2024,February,Thursday,False,High,544818,21110
+2024-02-08,Healthcare,5185,Card,2,8,2024,February,Thursday,False,High,550003,21110
+2024-02-08,Entertainment,5209,UPI,2,8,2024,February,Thursday,False,High,555212,21110
+2024-02-08,Shopping,4480,Net Banking,2,8,2024,February,Thursday,False,High,559692,21110
+2024-02-09,Healthcare,2094,Cash,2,9,2024,February,Friday,False,Medium,561786,2094
+2024-02-10,Healthcare,177,UPI,2,10,2024,February,Saturday,True,Low,561963,8844
+2024-02-10,Healthcare,8667,Card,2,10,2024,February,Saturday,True,High,570630,8844
+2024-02-11,Rent,18361,UPI,2,11,2024,February,Sunday,True,High,588991,22704
+2024-02-11,Entertainment,4343,Card,2,11,2024,February,Sunday,True,High,593334,22704
+2024-02-12,Rent,18169,UPI,2,12,2024,February,Monday,False,High,611503,18169
+2024-02-13,Rent,11638,Card,2,13,2024,February,Tuesday,False,High,623141,17025
+2024-02-13,Shopping,5387,Card,2,13,2024,February,Tuesday,False,High,628528,17025
+2024-02-14,Travel,7426,Net Banking,2,14,2024,February,Wednesday,False,High,635954,10161
+2024-02-14,Travel,2735,Cash,2,14,2024,February,Wednesday,False,Medium,638689,10161
+2024-02-15,Travel,4931,Cash,2,15,2024,February,Thursday,False,High,643620,12114
+2024-02-15,Shopping,7183,UPI,2,15,2024,February,Thursday,False,High,650803,12114
+2024-02-16,Healthcare,1621,Card,2,16,2024,February,Friday,False,Medium,652424,9691
+2024-02-16,Bills,8070,Cash,2,16,2024,February,Friday,False,High,660494,9691
+2024-02-17,Shopping,2932,Card,2,17,2024,February,Saturday,True,Medium,663426,34065
+2024-02-17,Travel,7043,Cash,2,17,2024,February,Saturday,True,High,670469,34065
+2024-02-17,Bills,1051,Card,2,17,2024,February,Saturday,True,Medium,671520,34065
+2024-02-17,Healthcare,8780,Card,2,17,2024,February,Saturday,True,High,680300,34065
+2024-02-17,Travel,3694,Net Banking,2,17,2024,February,Saturday,True,High,683994,34065
+2024-02-17,Healthcare,3154,UPI,2,17,2024,February,Saturday,True,High,687148,34065
+2024-02-17,Bills,7411,Net Banking,2,17,2024,February,Saturday,True,High,694559,34065
+2024-02-18,Travel,1862,Net Banking,2,18,2024,February,Sunday,True,Medium,696421,23054
+2024-02-18,Rent,16601,Net Banking,2,18,2024,February,Sunday,True,High,713022,23054
+2024-02-18,Entertainment,4591,Card,2,18,2024,February,Sunday,True,High,717613,23054
+2024-02-19,Healthcare,7743,Cash,2,19,2024,February,Monday,False,High,725356,8441
+2024-02-19,Food,698,UPI,2,19,2024,February,Monday,False,Medium,726054,8441
+2024-02-20,Food,651,Cash,2,20,2024,February,Tuesday,False,Medium,726705,33367
+2024-02-20,Healthcare,7890,Card,2,20,2024,February,Tuesday,False,High,734595,33367
+2024-02-20,Shopping,6866,Cash,2,20,2024,February,Tuesday,False,High,741461,33367
+2024-02-20,Rent,8894,Net Banking,2,20,2024,February,Tuesday,False,High,750355,33367
+2024-02-20,Bills,9066,Net Banking,2,20,2024,February,Tuesday,False,High,759421,33367
+2024-02-21,Food,183,Cash,2,21,2024,February,Wednesday,False,Low,759604,20840
+2024-02-21,Travel,9750,Card,2,21,2024,February,Wednesday,False,High,769354,20840
+2024-02-21,Travel,5508,UPI,2,21,2024,February,Wednesday,False,High,774862,20840
+2024-02-21,Shopping,5399,Cash,2,21,2024,February,Wednesday,False,High,780261,20840
+2024-02-22,Travel,4762,UPI,2,22,2024,February,Thursday,False,High,785023,32288
+2024-02-22,Healthcare,8084,Net Banking,2,22,2024,February,Thursday,False,High,793107,32288
+2024-02-22,Rent,8207,UPI,2,22,2024,February,Thursday,False,High,801314,32288
+2024-02-22,Bills,9015,UPI,2,22,2024,February,Thursday,False,High,810329,32288
+2024-02-22,Healthcare,2220,Card,2,22,2024,February,Thursday,False,Medium,812549,32288
+2024-02-23,Travel,8619,Net Banking,2,23,2024,February,Friday,False,High,821168,44785
+2024-02-23,Rent,18181,Net Banking,2,23,2024,February,Friday,False,High,839349,44785
+2024-02-23,Entertainment,9497,UPI,2,23,2024,February,Friday,False,High,848846,44785
+2024-02-23,Food,943,UPI,2,23,2024,February,Friday,False,Medium,849789,44785
+2024-02-23,Food,782,Net Banking,2,23,2024,February,Friday,False,Medium,850571,44785
+2024-02-23,Bills,6138,Card,2,23,2024,February,Friday,False,High,856709,44785
+2024-02-23,Food,625,Cash,2,23,2024,February,Friday,False,Medium,857334,44785
+2024-02-24,Bills,4303,Cash,2,24,2024,February,Saturday,True,High,861637,9745
+2024-02-24,Bills,5442,Cash,2,24,2024,February,Saturday,True,High,867079,9745
+2024-02-26,Healthcare,1486,Card,2,26,2024,February,Monday,False,Medium,868565,1486
+2024-02-27,Rent,14675,Card,2,27,2024,February,Tuesday,False,High,883240,33514
+2024-02-27,Food,675,Card,2,27,2024,February,Tuesday,False,Medium,883915,33514
+2024-02-27,Shopping,6867,Card,2,27,2024,February,Tuesday,False,High,890782,33514
+2024-02-27,Travel,2521,Net Banking,2,27,2024,February,Tuesday,False,Medium,893303,33514
+2024-02-27,Food,961,Cash,2,27,2024,February,Tuesday,False,Medium,894264,33514
+2024-02-27,Bills,7815,Net Banking,2,27,2024,February,Tuesday,False,High,902079,33514
+2024-02-28,Bills,9452,Cash,2,28,2024,February,Wednesday,False,High,911531,13083
+2024-02-28,Bills,3631,Net Banking,2,28,2024,February,Wednesday,False,High,915162,13083
+2024-02-29,Food,893,Net Banking,2,29,2024,February,Thursday,False,Medium,916055,8362
+2024-02-29,Travel,2443,Cash,2,29,2024,February,Thursday,False,Medium,918498,8362
+2024-02-29,Shopping,1859,UPI,2,29,2024,February,Thursday,False,Medium,920357,8362
+2024-02-29,Entertainment,3167,UPI,2,29,2024,February,Thursday,False,High,923524,8362
+2024-03-01,Food,369,UPI,3,1,2024,March,Friday,False,Low,923893,369
+2024-03-02,Food,330,Net Banking,3,2,2024,March,Saturday,True,Low,924223,29856
+2024-03-02,Entertainment,8507,UPI,3,2,2024,March,Saturday,True,High,932730,29856
+2024-03-02,Healthcare,6665,Card,3,2,2024,March,Saturday,True,High,939395,29856
+2024-03-02,Healthcare,7883,Cash,3,2,2024,March,Saturday,True,High,947278,29856
+2024-03-02,Bills,6471,Cash,3,2,2024,March,Saturday,True,High,953749,29856
+2024-03-03,Healthcare,8107,Card,3,3,2024,March,Sunday,True,High,961856,30638
+2024-03-03,Rent,11453,Card,3,3,2024,March,Sunday,True,High,973309,30638
+2024-03-03,Bills,5842,Cash,3,3,2024,March,Sunday,True,High,979151,30638
+2024-03-03,Entertainment,5236,Cash,3,3,2024,March,Sunday,True,High,984387,30638
+2024-03-04,Food,120,Cash,3,4,2024,March,Monday,False,Low,984507,120
+2024-03-05,Shopping,2132,Net Banking,3,5,2024,March,Tuesday,False,Medium,986639,26989
+2024-03-05,Shopping,8262,Cash,3,5,2024,March,Tuesday,False,High,994901,26989
+2024-03-05,Rent,16595,Cash,3,5,2024,March,Tuesday,False,High,1011496,26989
+2024-03-06,Shopping,1965,Cash,3,6,2024,March,Wednesday,False,Medium,1013461,19544
+2024-03-06,Rent,17579,Net Banking,3,6,2024,March,Wednesday,False,High,1031040,19544
+2024-03-07,Entertainment,9105,Card,3,7,2024,March,Thursday,False,High,1040145,17418
+2024-03-07,Bills,1404,UPI,3,7,2024,March,Thursday,False,Medium,1041549,17418
+2024-03-07,Healthcare,6909,Card,3,7,2024,March,Thursday,False,High,1048458,17418
+2024-03-08,Food,402,Cash,3,8,2024,March,Friday,False,Low,1048860,20398
+2024-03-08,Rent,19996,Card,3,8,2024,March,Friday,False,High,1068856,20398
+2024-03-09,Healthcare,8107,Cash,3,9,2024,March,Saturday,True,High,1076963,24946
+2024-03-09,Healthcare,4312,UPI,3,9,2024,March,Saturday,True,High,1081275,24946
+2024-03-09,Food,786,Net Banking,3,9,2024,March,Saturday,True,Medium,1082061,24946
+2024-03-09,Travel,3661,Card,3,9,2024,March,Saturday,True,High,1085722,24946
+2024-03-09,Healthcare,8080,Cash,3,9,2024,March,Saturday,True,High,1093802,24946
+2024-03-10,Travel,6222,Net Banking,3,10,2024,March,Sunday,True,High,1100024,14392
+2024-03-10,Healthcare,8170,Cash,3,10,2024,March,Sunday,True,High,1108194,14392
+2024-03-11,Shopping,2343,Card,3,11,2024,March,Monday,False,Medium,1110537,5003
+2024-03-11,Shopping,2660,Net Banking,3,11,2024,March,Monday,False,Medium,1113197,5003
+2024-03-12,Travel,700,Net Banking,3,12,2024,March,Tuesday,False,Medium,1113897,9058
+2024-03-12,Shopping,8358,UPI,3,12,2024,March,Tuesday,False,High,1122255,9058
+2024-03-13,Travel,8937,Card,3,13,2024,March,Wednesday,False,High,1131192,8937
+2024-03-15,Bills,9238,Card,3,15,2024,March,Friday,False,High,1140430,17869
+2024-03-15,Bills,4306,Cash,3,15,2024,March,Friday,False,High,1144736,17869
+2024-03-15,Healthcare,4325,Net Banking,3,15,2024,March,Friday,False,High,1149061,17869
+2024-03-16,Food,303,Net Banking,3,16,2024,March,Saturday,True,Low,1149364,303
+2024-03-20,Rent,17461,UPI,3,20,2024,March,Wednesday,False,High,1166825,17461
+2024-03-21,Entertainment,4334,Net Banking,3,21,2024,March,Thursday,False,High,1171159,19710
+2024-03-21,Healthcare,9544,Card,3,21,2024,March,Thursday,False,High,1180703,19710
+2024-03-21,Bills,5832,UPI,3,21,2024,March,Thursday,False,High,1186535,19710
+2024-03-22,Entertainment,6054,Net Banking,3,22,2024,March,Friday,False,High,1192589,17950
+2024-03-22,Shopping,3590,Card,3,22,2024,March,Friday,False,High,1196179,17950
+2024-03-22,Rent,8306,Net Banking,3,22,2024,March,Friday,False,High,1204485,17950
+2024-03-24,Rent,8661,Net Banking,3,24,2024,March,Sunday,True,High,1213146,31789
+2024-03-24,Food,619,Net Banking,3,24,2024,March,Sunday,True,Medium,1213765,31789
+2024-03-24,Healthcare,5568,Card,3,24,2024,March,Sunday,True,High,1219333,31789
+2024-03-24,Rent,16941,Net Banking,3,24,2024,March,Sunday,True,High,1236274,31789
+2024-03-25,Shopping,3394,Card,3,25,2024,March,Monday,False,High,1239668,3394
+2024-03-26,Shopping,7786,Cash,3,26,2024,March,Tuesday,False,High,1247454,40917
+2024-03-26,Rent,17094,Net Banking,3,26,2024,March,Tuesday,False,High,1264548,40917
+2024-03-26,Shopping,2745,Card,3,26,2024,March,Tuesday,False,Medium,1267293,40917
+2024-03-26,Entertainment,9042,Net Banking,3,26,2024,March,Tuesday,False,High,1276335,40917
+2024-03-26,Shopping,4250,UPI,3,26,2024,March,Tuesday,False,High,1280585,40917
+2024-03-27,Bills,3130,Cash,3,27,2024,March,Wednesday,False,High,1283715,3130
+2024-03-28,Travel,9785,UPI,3,28,2024,March,Thursday,False,High,1293500,32929
+2024-03-28,Bills,3491,Cash,3,28,2024,March,Thursday,False,High,1296991,32929
+2024-03-28,Rent,19653,Card,3,28,2024,March,Thursday,False,High,1316644,32929
+2024-03-29,Rent,8514,UPI,3,29,2024,March,Friday,False,High,1325158,20749
+2024-03-29,Food,474,UPI,3,29,2024,March,Friday,False,Low,1325632,20749
+2024-03-29,Bills,3617,Cash,3,29,2024,March,Friday,False,High,1329249,20749
+2024-03-29,Entertainment,8144,Net Banking,3,29,2024,March,Friday,False,High,1337393,20749
+2024-03-30,Food,328,Net Banking,3,30,2024,March,Saturday,True,Low,1337721,32480
+2024-03-30,Entertainment,9433,Net Banking,3,30,2024,March,Saturday,True,High,1347154,32480
+2024-03-30,Rent,9266,Cash,3,30,2024,March,Saturday,True,High,1356420,32480
+2024-03-30,Shopping,4207,Cash,3,30,2024,March,Saturday,True,High,1360627,32480
+2024-03-30,Shopping,9246,Card,3,30,2024,March,Saturday,True,High,1369873,32480
+2024-04-01,Bills,3740,Net Banking,4,1,2024,April,Monday,False,High,1373613,31868
+2024-04-01,Healthcare,6383,UPI,4,1,2024,April,Monday,False,High,1379996,31868
+2024-04-01,Rent,18971,Card,4,1,2024,April,Monday,False,High,1398967,31868
+2024-04-01,Travel,2774,Cash,4,1,2024,April,Monday,False,Medium,1401741,31868
+2024-04-02,Bills,154,Card,4,2,2024,April,Tuesday,False,Low,1401895,18925
+2024-04-02,Shopping,6268,Net Banking,4,2,2024,April,Tuesday,False,High,1408163,18925
+2024-04-02,Entertainment,4323,Cash,4,2,2024,April,Tuesday,False,High,1412486,18925
+2024-04-02,Food,956,Net Banking,4,2,2024,April,Tuesday,False,Medium,1413442,18925
+2024-04-02,Shopping,7224,Card,4,2,2024,April,Tuesday,False,High,1420666,18925
+2024-04-03,Entertainment,9118,Cash,4,3,2024,April,Wednesday,False,High,1429784,15403
+2024-04-03,Travel,6285,Cash,4,3,2024,April,Wednesday,False,High,1436069,15403
+2024-04-04,Rent,8352,Net Banking,4,4,2024,April,Thursday,False,High,1444421,9794
+2024-04-04,Travel,1442,Cash,4,4,2024,April,Thursday,False,Medium,1445863,9794
+2024-04-05,Bills,8769,Card,4,5,2024,April,Friday,False,High,1454632,39563
+2024-04-05,Food,603,Cash,4,5,2024,April,Friday,False,Medium,1455235,39563
+2024-04-05,Entertainment,5888,UPI,4,5,2024,April,Friday,False,High,1461123,39563
+2024-04-05,Healthcare,6709,UPI,4,5,2024,April,Friday,False,High,1467832,39563
+2024-04-05,Entertainment,7238,UPI,4,5,2024,April,Friday,False,High,1475070,39563
+2024-04-05,Rent,10356,Cash,4,5,2024,April,Friday,False,High,1485426,39563
+2024-04-06,Entertainment,8073,Card,4,6,2024,April,Saturday,True,High,1493499,12350
+2024-04-06,Entertainment,4277,UPI,4,6,2024,April,Saturday,True,High,1497776,12350
+2024-04-07,Food,990,Card,4,7,2024,April,Sunday,True,Medium,1498766,1365
+2024-04-07,Food,375,UPI,4,7,2024,April,Sunday,True,Low,1499141,1365
+2024-04-08,Travel,3128,Cash,4,8,2024,April,Monday,False,High,1502269,52977
+2024-04-08,Rent,8955,Net Banking,4,8,2024,April,Monday,False,High,1511224,52977
+2024-04-08,Healthcare,3801,UPI,4,8,2024,April,Monday,False,High,1515025,52977
+2024-04-08,Food,936,Card,4,8,2024,April,Monday,False,Medium,1515961,52977
+2024-04-08,Food,559,Card,4,8,2024,April,Monday,False,Medium,1516520,52977
+2024-04-08,Rent,15979,Net Banking,4,8,2024,April,Monday,False,High,1532499,52977
+2024-04-08,Shopping,2673,Cash,4,8,2024,April,Monday,False,Medium,1535172,52977
+2024-04-08,Rent,16946,Card,4,8,2024,April,Monday,False,High,1552118,52977
+2024-04-09,Entertainment,2519,UPI,4,9,2024,April,Tuesday,False,Medium,1554637,10224
+2024-04-09,Travel,6991,Net Banking,4,9,2024,April,Tuesday,False,High,1561628,10224
+2024-04-09,Travel,714,Card,4,9,2024,April,Tuesday,False,Medium,1562342,10224
+2024-04-10,Healthcare,7717,UPI,4,10,2024,April,Wednesday,False,High,1570059,19318
+2024-04-10,Entertainment,3910,Card,4,10,2024,April,Wednesday,False,High,1573969,19318
+2024-04-10,Food,652,UPI,4,10,2024,April,Wednesday,False,Medium,1574621,19318
+2024-04-10,Bills,3142,Card,4,10,2024,April,Wednesday,False,High,1577763,19318
+2024-04-10,Shopping,3897,Card,4,10,2024,April,Wednesday,False,High,1581660,19318
+2024-04-12,Shopping,1340,Net Banking,4,12,2024,April,Friday,False,Medium,1583000,46836
+2024-04-12,Rent,16442,Net Banking,4,12,2024,April,Friday,False,High,1599442,46836
+2024-04-12,Shopping,445,Net Banking,4,12,2024,April,Friday,False,Low,1599887,46836
+2024-04-12,Rent,19148,Cash,4,12,2024,April,Friday,False,High,1619035,46836
+2024-04-12,Entertainment,9461,Card,4,12,2024,April,Friday,False,High,1628496,46836
+2024-04-13,Healthcare,8733,Net Banking,4,13,2024,April,Saturday,True,High,1637229,57543
+2024-04-13,Food,523,Card,4,13,2024,April,Saturday,True,Medium,1637752,57543
+2024-04-13,Shopping,2813,Net Banking,4,13,2024,April,Saturday,True,Medium,1640565,57543
+2024-04-13,Rent,19787,Cash,4,13,2024,April,Saturday,True,High,1660352,57543
+2024-04-13,Entertainment,3844,Net Banking,4,13,2024,April,Saturday,True,High,1664196,57543
+2024-04-13,Rent,15005,UPI,4,13,2024,April,Saturday,True,High,1679201,57543
+2024-04-13,Healthcare,6838,Cash,4,13,2024,April,Saturday,True,High,1686039,57543
+2024-04-15,Travel,9965,Cash,4,15,2024,April,Monday,False,High,1696004,12387
+2024-04-15,Shopping,2422,UPI,4,15,2024,April,Monday,False,Medium,1698426,12387
+2024-04-16,Bills,7661,Net Banking,4,16,2024,April,Tuesday,False,High,1706087,7661
+2024-04-17,Travel,3819,Cash,4,17,2024,April,Wednesday,False,High,1709906,18266
+2024-04-17,Entertainment,5236,Cash,4,17,2024,April,Wednesday,False,High,1715142,18266
+2024-04-17,Bills,9211,UPI,4,17,2024,April,Wednesday,False,High,1724353,18266
+2024-04-18,Bills,4525,Cash,4,18,2024,April,Thursday,False,High,1728878,13755
+2024-04-18,Travel,9230,UPI,4,18,2024,April,Thursday,False,High,1738108,13755
+2024-04-19,Food,775,Cash,4,19,2024,April,Friday,False,Medium,1738883,775
+2024-04-20,Bills,2148,Card,4,20,2024,April,Saturday,True,Medium,1741031,18510
+2024-04-20,Entertainment,6952,Cash,4,20,2024,April,Saturday,True,High,1747983,18510
+2024-04-20,Entertainment,9410,UPI,4,20,2024,April,Saturday,True,High,1757393,18510
+2024-04-21,Healthcare,1581,UPI,4,21,2024,April,Sunday,True,Medium,1758974,6103
+2024-04-21,Bills,4522,Card,4,21,2024,April,Sunday,True,High,1763496,6103
+2024-04-22,Bills,9281,Net Banking,4,22,2024,April,Monday,False,High,1772777,29928
+2024-04-22,Bills,3576,UPI,4,22,2024,April,Monday,False,High,1776353,29928
+2024-04-22,Bills,1892,Net Banking,4,22,2024,April,Monday,False,Medium,1778245,29928
+2024-04-22,Shopping,226,UPI,4,22,2024,April,Monday,False,Low,1778471,29928
+2024-04-22,Rent,9927,Cash,4,22,2024,April,Monday,False,High,1788398,29928
+2024-04-22,Healthcare,5026,Card,4,22,2024,April,Monday,False,High,1793424,29928
+2024-04-23,Bills,7081,Card,4,23,2024,April,Tuesday,False,High,1800505,14190
+2024-04-23,Bills,7109,Card,4,23,2024,April,Tuesday,False,High,1807614,14190
+2024-04-24,Bills,6712,UPI,4,24,2024,April,Wednesday,False,High,1814326,14491
+2024-04-24,Bills,7779,Net Banking,4,24,2024,April,Wednesday,False,High,1822105,14491
+2024-04-25,Food,877,UPI,4,25,2024,April,Thursday,False,Medium,1822982,22849
+2024-04-25,Healthcare,8070,UPI,4,25,2024,April,Thursday,False,High,1831052,22849
+2024-04-25,Bills,5897,Cash,4,25,2024,April,Thursday,False,High,1836949,22849
+2024-04-25,Entertainment,6266,Net Banking,4,25,2024,April,Thursday,False,High,1843215,22849
+2024-04-25,Travel,1739,Net Banking,4,25,2024,April,Thursday,False,Medium,1844954,22849
+2024-04-26,Healthcare,6086,UPI,4,26,2024,April,Friday,False,High,1851040,47233
+2024-04-26,Travel,8338,Net Banking,4,26,2024,April,Friday,False,High,1859378,47233
+2024-04-26,Rent,14563,Net Banking,4,26,2024,April,Friday,False,High,1873941,47233
+2024-04-26,Rent,18246,UPI,4,26,2024,April,Friday,False,High,1892187,47233
+2024-04-27,Entertainment,4093,Card,4,27,2024,April,Saturday,True,High,1896280,11340
+2024-04-27,Shopping,7247,Net Banking,4,27,2024,April,Saturday,True,High,1903527,11340
+2024-04-28,Entertainment,5105,Card,4,28,2024,April,Sunday,True,High,1908632,5105
+2024-04-29,Entertainment,6745,Cash,4,29,2024,April,Monday,False,High,1915377,9849
+2024-04-29,Bills,3104,Cash,4,29,2024,April,Monday,False,High,1918481,9849
+2024-04-30,Bills,893,Card,4,30,2024,April,Tuesday,False,Medium,1919374,6772
+2024-04-30,Shopping,5879,Net Banking,4,30,2024,April,Tuesday,False,High,1925253,6772
+2024-05-01,Rent,10430,Card,5,1,2024,May,Wednesday,False,High,1935683,10813
+2024-05-01,Food,383,Cash,5,1,2024,May,Wednesday,False,Low,1936066,10813
+2024-05-02,Healthcare,9624,Net Banking,5,2,2024,May,Thursday,False,High,1945690,12622
+2024-05-02,Healthcare,2998,UPI,5,2,2024,May,Thursday,False,Medium,1948688,12622
+2024-05-03,Rent,9712,UPI,5,3,2024,May,Friday,False,High,1958400,66318
+2024-05-03,Travel,8677,Cash,5,3,2024,May,Friday,False,High,1967077,66318
+2024-05-03,Bills,5667,Net Banking,5,3,2024,May,Friday,False,High,1972744,66318
+2024-05-03,Rent,12732,Cash,5,3,2024,May,Friday,False,High,1985476,66318
+2024-05-03,Rent,15294,Cash,5,3,2024,May,Friday,False,High,2000770,66318
+2024-05-03,Rent,14236,Net Banking,5,3,2024,May,Friday,False,High,2015006,66318
+2024-05-04,Entertainment,6312,UPI,5,4,2024,May,Saturday,True,High,2021318,6312
+2024-05-05,Bills,1954,Card,5,5,2024,May,Sunday,True,Medium,2023272,2160
+2024-05-05,Food,206,Net Banking,5,5,2024,May,Sunday,True,Low,2023478,2160
+2024-05-06,Food,985,UPI,5,6,2024,May,Monday,False,Medium,2024463,8226
+2024-05-06,Travel,7241,Cash,5,6,2024,May,Monday,False,High,2031704,8226
+2024-05-07,Travel,7794,Card,5,7,2024,May,Tuesday,False,High,2039498,39897
+2024-05-07,Food,109,UPI,5,7,2024,May,Tuesday,False,Low,2039607,39897
+2024-05-07,Bills,2243,Card,5,7,2024,May,Tuesday,False,Medium,2041850,39897
+2024-05-07,Healthcare,3562,UPI,5,7,2024,May,Tuesday,False,High,2045412,39897
+2024-05-07,Entertainment,7468,Cash,5,7,2024,May,Tuesday,False,High,2052880,39897
+2024-05-07,Entertainment,194,Card,5,7,2024,May,Tuesday,False,Low,2053074,39897
+2024-05-07,Rent,18527,Card,5,7,2024,May,Tuesday,False,High,2071601,39897
+2024-05-08,Bills,6998,UPI,5,8,2024,May,Wednesday,False,High,2078599,40544
+2024-05-08,Travel,2972,UPI,5,8,2024,May,Wednesday,False,Medium,2081571,40544
+2024-05-08,Healthcare,4973,Cash,5,8,2024,May,Wednesday,False,High,2086544,40544
+2024-05-08,Shopping,6051,Cash,5,8,2024,May,Wednesday,False,High,2092595,40544
+2024-05-08,Bills,5704,Cash,5,8,2024,May,Wednesday,False,High,2098299,40544
+2024-05-08,Shopping,5688,Cash,5,8,2024,May,Wednesday,False,High,2103987,40544
+2024-05-08,Bills,8158,UPI,5,8,2024,May,Wednesday,False,High,2112145,40544
+2024-05-09,Bills,4246,Cash,5,9,2024,May,Thursday,False,High,2116391,20410
+2024-05-09,Bills,1745,Net Banking,5,9,2024,May,Thursday,False,Medium,2118136,20410
+2024-05-09,Travel,1833,Card,5,9,2024,May,Thursday,False,Medium,2119969,20410
+2024-05-09,Shopping,324,Card,5,9,2024,May,Thursday,False,Low,2120293,20410
+2024-05-09,Shopping,4121,Cash,5,9,2024,May,Thursday,False,High,2124414,20410
+2024-05-09,Entertainment,8141,Net Banking,5,9,2024,May,Thursday,False,High,2132555,20410
+2024-05-10,Entertainment,1348,Net Banking,5,10,2024,May,Friday,False,Medium,2133903,31977
+2024-05-10,Rent,8458,Card,5,10,2024,May,Friday,False,High,2142361,31977
+2024-05-10,Shopping,7589,Net Banking,5,10,2024,May,Friday,False,High,2149950,31977
+2024-05-10,Healthcare,7286,Card,5,10,2024,May,Friday,False,High,2157236,31977
+2024-05-10,Entertainment,7296,Cash,5,10,2024,May,Friday,False,High,2164532,31977
+2024-05-11,Shopping,5660,Cash,5,11,2024,May,Saturday,True,High,2170192,15454
+2024-05-11,Shopping,9193,Net Banking,5,11,2024,May,Saturday,True,High,2179385,15454
+2024-05-11,Food,601,Net Banking,5,11,2024,May,Saturday,True,Medium,2179986,15454
+2024-05-13,Shopping,6459,Net Banking,5,13,2024,May,Monday,False,High,2186445,6819
+2024-05-13,Entertainment,360,UPI,5,13,2024,May,Monday,False,Low,2186805,6819
+2024-05-14,Bills,8295,Net Banking,5,14,2024,May,Tuesday,False,High,2195100,22581
+2024-05-14,Food,356,Card,5,14,2024,May,Tuesday,False,Low,2195456,22581
+2024-05-14,Bills,4327,Cash,5,14,2024,May,Tuesday,False,High,2199783,22581
+2024-05-14,Entertainment,9603,UPI,5,14,2024,May,Tuesday,False,High,2209386,22581
+2024-05-15,Bills,5568,UPI,5,15,2024,May,Wednesday,False,High,2214954,17388
+2024-05-15,Healthcare,5307,UPI,5,15,2024,May,Wednesday,False,High,2220261,17388
+2024-05-15,Bills,6513,Card,5,15,2024,May,Wednesday,False,High,2226774,17388
+2024-05-16,Rent,8158,Net Banking,5,16,2024,May,Thursday,False,High,2234932,23069
+2024-05-16,Rent,9560,Net Banking,5,16,2024,May,Thursday,False,High,2244492,23069
+2024-05-16,Bills,2543,Cash,5,16,2024,May,Thursday,False,Medium,2247035,23069
+2024-05-16,Entertainment,2808,Net Banking,5,16,2024,May,Thursday,False,Medium,2249843,23069
+2024-05-17,Healthcare,9474,Card,5,17,2024,May,Friday,False,High,2259317,9474
+2024-05-18,Bills,636,Net Banking,5,18,2024,May,Saturday,True,Medium,2259953,1028
+2024-05-18,Food,392,UPI,5,18,2024,May,Saturday,True,Low,2260345,1028
+2024-05-19,Healthcare,7664,UPI,5,19,2024,May,Sunday,True,High,2268009,30309
+2024-05-19,Rent,13631,Cash,5,19,2024,May,Sunday,True,High,2281640,30309
+2024-05-19,Entertainment,9014,Cash,5,19,2024,May,Sunday,True,High,2290654,30309
+2024-05-21,Bills,3787,UPI,5,21,2024,May,Tuesday,False,High,2294441,9688
+2024-05-21,Food,386,UPI,5,21,2024,May,Tuesday,False,Low,2294827,9688
+2024-05-21,Bills,5515,Cash,5,21,2024,May,Tuesday,False,High,2300342,9688
+2024-05-22,Shopping,6919,Net Banking,5,22,2024,May,Wednesday,False,High,2307261,7438
+2024-05-22,Shopping,519,UPI,5,22,2024,May,Wednesday,False,Medium,2307780,7438
+2024-05-23,Food,232,Net Banking,5,23,2024,May,Thursday,False,Low,2308012,11998
+2024-05-23,Travel,4530,Card,5,23,2024,May,Thursday,False,High,2312542,11998
+2024-05-23,Entertainment,1600,Cash,5,23,2024,May,Thursday,False,Medium,2314142,11998
+2024-05-23,Food,262,Cash,5,23,2024,May,Thursday,False,Low,2314404,11998
+2024-05-23,Travel,3649,Net Banking,5,23,2024,May,Thursday,False,High,2318053,11998
+2024-05-23,Entertainment,1725,Card,5,23,2024,May,Thursday,False,Medium,2319778,11998
+2024-05-24,Entertainment,7060,UPI,5,24,2024,May,Friday,False,High,2326838,10635
+2024-05-24,Food,937,UPI,5,24,2024,May,Friday,False,Medium,2327775,10635
+2024-05-24,Shopping,2638,Net Banking,5,24,2024,May,Friday,False,Medium,2330413,10635
+2024-05-25,Shopping,2160,Card,5,25,2024,May,Saturday,True,Medium,2332573,14804
+2024-05-25,Rent,12644,Net Banking,5,25,2024,May,Saturday,True,High,2345217,14804
+2024-05-26,Healthcare,3323,Card,5,26,2024,May,Sunday,True,High,2348540,36157
+2024-05-26,Bills,4190,Net Banking,5,26,2024,May,Sunday,True,High,2352730,36157
+2024-05-26,Travel,8577,Net Banking,5,26,2024,May,Sunday,True,High,2361307,36157
+2024-05-26,Shopping,3172,Cash,5,26,2024,May,Sunday,True,High,2364479,36157
+2024-05-26,Shopping,5071,UPI,5,26,2024,May,Sunday,True,High,2369550,36157
+2024-05-26,Entertainment,6883,Cash,5,26,2024,May,Sunday,True,High,2376433,36157
+2024-05-26,Bills,4941,Net Banking,5,26,2024,May,Sunday,True,High,2381374,36157
+2024-05-27,Bills,1305,Cash,5,27,2024,May,Monday,False,Medium,2382679,8749
+2024-05-27,Shopping,6590,Card,5,27,2024,May,Monday,False,High,2389269,8749
+2024-05-27,Food,360,Net Banking,5,27,2024,May,Monday,False,Low,2389629,8749
+2024-05-27,Food,494,Cash,5,27,2024,May,Monday,False,Low,2390123,8749
+2024-05-29,Bills,5501,Cash,5,29,2024,May,Wednesday,False,High,2395624,13080
+2024-05-29,Bills,7579,Cash,5,29,2024,May,Wednesday,False,High,2403203,13080
+2024-05-30,Rent,15179,Net Banking,5,30,2024,May,Thursday,False,High,2418382,25629
+2024-05-30,Entertainment,1022,Net Banking,5,30,2024,May,Thursday,False,Medium,2419404,25629
+2024-05-30,Travel,5896,Cash,5,30,2024,May,Thursday,False,High,2425300,25629
+2024-05-30,Shopping,3532,Card,5,30,2024,May,Thursday,False,High,2428832,25629
+2024-05-31,Travel,5332,Card,5,31,2024,May,Friday,False,High,2434164,22393
+2024-05-31,Travel,927,UPI,5,31,2024,May,Friday,False,Medium,2435091,22393
+2024-05-31,Rent,11665,UPI,5,31,2024,May,Friday,False,High,2446756,22393
+2024-05-31,Food,404,Cash,5,31,2024,May,Friday,False,Low,2447160,22393
+2024-05-31,Shopping,3729,Net Banking,5,31,2024,May,Friday,False,High,2450889,22393
+2024-05-31,Food,336,Cash,5,31,2024,May,Friday,False,Low,2451225,22393
+2024-06-01,Rent,10071,Cash,6,1,2024,June,Saturday,True,High,2461296,16433
+2024-06-01,Bills,2811,Card,6,1,2024,June,Saturday,True,Medium,2464107,16433
+2024-06-01,Travel,3551,Card,6,1,2024,June,Saturday,True,High,2467658,16433
+2024-06-02,Travel,335,Cash,6,2,2024,June,Sunday,True,Low,2467993,599
+2024-06-02,Food,264,Cash,6,2,2024,June,Sunday,True,Low,2468257,599
+2024-06-03,Shopping,8654,UPI,6,3,2024,June,Monday,False,High,2476911,10376
+2024-06-03,Healthcare,1722,Net Banking,6,3,2024,June,Monday,False,Medium,2478633,10376
+2024-06-05,Bills,3630,UPI,6,5,2024,June,Wednesday,False,High,2482263,3630
+2024-06-06,Bills,1043,Card,6,6,2024,June,Thursday,False,Medium,2483306,42513
+2024-06-06,Entertainment,9604,Net Banking,6,6,2024,June,Thursday,False,High,2492910,42513
+2024-06-06,Rent,12703,Card,6,6,2024,June,Thursday,False,High,2505613,42513
+2024-06-06,Rent,19163,UPI,6,6,2024,June,Thursday,False,High,2524776,42513
+2024-06-07,Travel,788,UPI,6,7,2024,June,Friday,False,Medium,2525564,788
+2024-06-08,Bills,2817,Card,6,8,2024,June,Saturday,True,Medium,2528381,29687
+2024-06-08,Travel,6740,Cash,6,8,2024,June,Saturday,True,High,2535121,29687
+2024-06-08,Entertainment,4133,Net Banking,6,8,2024,June,Saturday,True,High,2539254,29687
+2024-06-08,Bills,5473,Net Banking,6,8,2024,June,Saturday,True,High,2544727,29687
+2024-06-08,Food,842,Card,6,8,2024,June,Saturday,True,Medium,2545569,29687
+2024-06-08,Entertainment,4551,Net Banking,6,8,2024,June,Saturday,True,High,2550120,29687
+2024-06-08,Shopping,5131,UPI,6,8,2024,June,Saturday,True,High,2555251,29687
+2024-06-09,Rent,15057,Net Banking,6,9,2024,June,Sunday,True,High,2570308,45722
+2024-06-09,Bills,3400,Net Banking,6,9,2024,June,Sunday,True,High,2573708,45722
+2024-06-09,Shopping,3672,Net Banking,6,9,2024,June,Sunday,True,High,2577380,45722
+2024-06-09,Entertainment,8092,Net Banking,6,9,2024,June,Sunday,True,High,2585472,45722
+2024-06-09,Shopping,8528,Card,6,9,2024,June,Sunday,True,High,2594000,45722
+2024-06-09,Healthcare,5722,Card,6,9,2024,June,Sunday,True,High,2599722,45722
+2024-06-09,Food,655,Card,6,9,2024,June,Sunday,True,Medium,2600377,45722
+2024-06-09,Food,596,Net Banking,6,9,2024,June,Sunday,True,Medium,2600973,45722
+2024-06-10,Bills,1719,UPI,6,10,2024,June,Monday,False,Medium,2602692,3955
+2024-06-10,Bills,2236,UPI,6,10,2024,June,Monday,False,Medium,2604928,3955
+2024-06-11,Shopping,9423,Net Banking,6,11,2024,June,Tuesday,False,High,2614351,36689
+2024-06-11,Bills,7041,Card,6,11,2024,June,Tuesday,False,High,2621392,36689
+2024-06-11,Rent,12904,Cash,6,11,2024,June,Tuesday,False,High,2634296,36689
+2024-06-11,Travel,7321,UPI,6,11,2024,June,Tuesday,False,High,2641617,36689
+2024-06-12,Food,577,Net Banking,6,12,2024,June,Wednesday,False,Medium,2642194,21019
+2024-06-12,Rent,19894,Net Banking,6,12,2024,June,Wednesday,False,High,2662088,21019
+2024-06-12,Food,548,Cash,6,12,2024,June,Wednesday,False,Medium,2662636,21019
+2024-06-13,Food,722,Cash,6,13,2024,June,Thursday,False,Medium,2663358,722
+2024-06-14,Entertainment,3435,Card,6,14,2024,June,Friday,False,High,2666793,3435
+2024-06-15,Food,966,Cash,6,15,2024,June,Saturday,True,Medium,2667759,966
+2024-06-16,Rent,12790,UPI,6,16,2024,June,Sunday,True,High,2680549,27085
+2024-06-16,Rent,14295,Card,6,16,2024,June,Sunday,True,High,2694844,27085
+2024-06-17,Food,400,UPI,6,17,2024,June,Monday,False,Low,2695244,400
+2024-06-18,Travel,7774,Card,6,18,2024,June,Tuesday,False,High,2703018,31182
+2024-06-18,Healthcare,8746,Card,6,18,2024,June,Tuesday,False,High,2711764,31182
+2024-06-18,Healthcare,6128,Net Banking,6,18,2024,June,Tuesday,False,High,2717892,31182
+2024-06-18,Travel,8534,Cash,6,18,2024,June,Tuesday,False,High,2726426,31182
+2024-06-19,Healthcare,4446,Net Banking,6,19,2024,June,Wednesday,False,High,2730872,5373
+2024-06-19,Food,927,Card,6,19,2024,June,Wednesday,False,Medium,2731799,5373
+2024-06-20,Rent,18326,UPI,6,20,2024,June,Thursday,False,High,2750125,32090
+2024-06-20,Food,113,Net Banking,6,20,2024,June,Thursday,False,Low,2750238,32090
+2024-06-20,Travel,6614,UPI,6,20,2024,June,Thursday,False,High,2756852,32090
+2024-06-20,Healthcare,6333,Cash,6,20,2024,June,Thursday,False,High,2763185,32090
+2024-06-20,Food,704,Card,6,20,2024,June,Thursday,False,Medium,2763889,32090
+2024-06-21,Entertainment,4888,UPI,6,21,2024,June,Friday,False,High,2768777,4888
+2024-06-22,Healthcare,9096,Card,6,22,2024,June,Saturday,True,High,2777873,9096
+2024-06-23,Shopping,1163,UPI,6,23,2024,June,Sunday,True,Medium,2779036,13715
+2024-06-23,Entertainment,8332,UPI,6,23,2024,June,Sunday,True,High,2787368,13715
+2024-06-23,Travel,1928,Cash,6,23,2024,June,Sunday,True,Medium,2789296,13715
+2024-06-23,Bills,2292,UPI,6,23,2024,June,Sunday,True,Medium,2791588,13715
+2024-06-24,Rent,8956,Net Banking,6,24,2024,June,Monday,False,High,2800544,35045
+2024-06-24,Rent,17633,Net Banking,6,24,2024,June,Monday,False,High,2818177,35045
+2024-06-24,Healthcare,8456,Card,6,24,2024,June,Monday,False,High,2826633,35045
+2024-06-26,Bills,8784,UPI,6,26,2024,June,Wednesday,False,High,2835417,8911
+2024-06-26,Food,127,Net Banking,6,26,2024,June,Wednesday,False,Low,2835544,8911
+2024-06-27,Food,731,Net Banking,6,27,2024,June,Thursday,False,Medium,2836275,17418
+2024-06-27,Bills,8920,Cash,6,27,2024,June,Thursday,False,High,2845195,17418
+2024-06-27,Bills,7767,Cash,6,27,2024,June,Thursday,False,High,2852962,17418
+2024-06-28,Travel,7201,Cash,6,28,2024,June,Friday,False,High,2860163,24749
+2024-06-28,Travel,7793,UPI,6,28,2024,June,Friday,False,High,2867956,24749
+2024-06-28,Healthcare,6059,UPI,6,28,2024,June,Friday,False,High,2874015,24749
+2024-06-28,Travel,3696,Cash,6,28,2024,June,Friday,False,High,2877711,24749
+2024-06-29,Travel,2868,UPI,6,29,2024,June,Saturday,True,Medium,2880579,2868
+2024-06-30,Bills,2298,Cash,6,30,2024,June,Sunday,True,Medium,2882877,2298

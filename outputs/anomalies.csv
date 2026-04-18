@@ -1,0 +1,26 @@
+,Date,Category,Amount,Payment_Method,Month,Day,Year,Month_Name,Day_of_Week,Is_Weekend,Expense_Level,Cumulative_Spend,Daily_Total,Anomaly
+2,2024-01-01,Rent,18817,Card,1,1,2024,January,Monday,False,High,25717,25717,-1
+55,2024-01-22,Rent,18574,Net Banking,1,22,2024,January,Monday,False,High,235996,27517,-1
+86,2024-02-02,Rent,15867,Net Banking,2,2,2024,February,Friday,False,High,446470,75900,-1
+87,2024-02-02,Rent,19171,Card,2,2,2024,February,Friday,False,High,465641,75900,-1
+97,2024-02-06,Rent,14078,Net Banking,2,6,2024,February,Tuesday,False,High,512511,22341,-1
+100,2024-02-07,Rent,19577,Card,2,7,2024,February,Wednesday,False,High,538582,26071,-1
+155,2024-02-27,Rent,14675,Card,2,27,2024,February,Tuesday,False,High,883240,33514,-1
+187,2024-03-08,Rent,19996,Card,3,8,2024,March,Friday,False,High,1068856,20398,-1
+224,2024-03-28,Rent,19653,Card,3,28,2024,March,Thursday,False,High,1316644,32929,-1
+236,2024-04-01,Rent,18971,Card,4,1,2024,April,Monday,False,High,1398967,31868,-1
+262,2024-04-08,Rent,15979,Net Banking,4,8,2024,April,Monday,False,High,1532499,52977,-1
+274,2024-04-12,Rent,16442,Net Banking,4,12,2024,April,Friday,False,High,1599442,46836,-1
+276,2024-04-12,Rent,19148,Cash,4,12,2024,April,Friday,False,High,1619035,46836,-1
+281,2024-04-13,Rent,19787,Cash,4,13,2024,April,Saturday,True,High,1660352,57543,-1
+283,2024-04-13,Rent,15005,UPI,4,13,2024,April,Saturday,True,High,1679201,57543,-1
+316,2024-04-26,Rent,14563,Net Banking,4,26,2024,April,Friday,False,High,1873941,47233,-1
+333,2024-05-03,Rent,15294,Cash,5,3,2024,May,Friday,False,High,2000770,66318,-1
+334,2024-05-03,Rent,14236,Net Banking,5,3,2024,May,Friday,False,High,2015006,66318,-1
+346,2024-05-07,Rent,18527,Card,5,7,2024,May,Tuesday,False,High,2071601,39897,-1
+385,2024-05-19,Rent,13631,Cash,5,19,2024,May,Sunday,True,High,2281640,30309,-1
+416,2024-05-30,Rent,15179,Net Banking,5,30,2024,May,Thursday,False,High,2418382,25629,-1
+437,2024-06-06,Rent,19163,UPI,6,6,2024,June,Thursday,False,High,2524776,42513,-1
+446,2024-06-09,Rent,15057,Net Banking,6,9,2024,June,Sunday,True,High,2570308,45722,-1
+461,2024-06-12,Rent,19894,Net Banking,6,12,2024,June,Wednesday,False,High,2662088,21019,-1
+467,2024-06-16,Rent,14295,Card,6,16,2024,June,Sunday,True,High,2694844,27085,-1
